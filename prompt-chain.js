@@ -25,7 +25,7 @@ async function callWithPrompt(prompt) {
 }
 
 // Five step prompt chain
-export async function runPromptChain(customerQuery) {
+async function runPromptChain(customerQuery) {
     const outputs = [];
 
     // Step1 Interpret customer Intent
